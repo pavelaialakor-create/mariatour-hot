@@ -5,22 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Горячие туры — Мария Тур</title>
 <meta name="description" content="Горячие туры со скидками: Турция, Египет, ОАЭ, Таиланд, Грузия, Красная Поляна. Подбор под запрос, заявка в один клик.">
+<meta property="og:title" content="Горячие туры — Мария Тур">
+<meta property="og:description" content="Горячие туры со скидками до −35%. Подберём маршрут под вас.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230b1220'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23ffb020' stroke-width='4'/%3E%3Cpath d='M10 40c10-8 34-8 44 0' fill='none' stroke='%23ffb020' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{
   --bg:#0b1220; --card:#131c2e; --card2:#182339; --ink:#f2f5fa; --mut:#93a0b5;
   --accent:#ffb020; --accent2:#ff7a45; --ok:#37b24d; --line:rgba(255,255,255,.09);
   --radius:18px; --max:1120px;
-  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased;padding-bottom:72px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
 a{color:inherit}
 button{font:inherit;cursor:pointer;border:0}
-img{display:block;max-width:100%}
-
-/* header */
+section{scroll-margin-top:74px}
 header{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(11,18,32,.82);border-bottom:1px solid var(--line)}
 .hrow{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
 .logo{font-weight:800;letter-spacing:.2px;font-size:19px}
@@ -32,37 +34,31 @@ header{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rg
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(255,176,32,.28)}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn.sm{padding:8px 14px;font-size:14px}
-
-/* hero */
 .hero{position:relative;padding:72px 0 46px;overflow:hidden;background:
   radial-gradient(900px 420px at 78% -10%, rgba(255,176,32,.18), transparent 60%),
-  radial-gradient(700px 400px at 0% 10%, rgba(45,140,255,.14), transparent 60%);}
+  radial-gradient(700px 400px at 0% 10%, rgba(45,140,255,.14), transparent 60%)}
 .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.6px;max-width:820px}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .hero p{margin-top:16px;color:var(--mut);max-width:600px;font-size:17px}
 .hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
 .stats{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
-.stat b{display:block;font-size:24px;color:var(--ink)}
+.stat b{display:block;font-size:24px}
 .stat span{font-size:13px;color:var(--mut)}
-
-/* section */
 section{padding:34px 0}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
 .sec-head h2{font-size:26px;letter-spacing:-.3px}
 .sec-head p{color:var(--mut);font-size:14px}
-
-/* filters */
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
 .chip{background:var(--card);border:1px solid var(--line);color:var(--mut);padding:9px 15px;border-radius:999px;font-size:14px;transition:.15s}
 .chip:hover{color:var(--ink)}
 .chip.on{background:var(--accent);border-color:var(--accent);color:#1a1205;font-weight:700}
-
-/* grid */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
 .card:hover{transform:translateY(-3px);border-color:rgba(255,176,32,.45)}
-.cover{position:relative;height:168px;display:flex;align-items:center;justify-content:center;font-size:58px;background:linear-gradient(135deg,var(--c),#0b1220 130%)}
-.cover .badge{position:absolute;top:12px;left:12px;background:rgba(11,18,32,.72);backdrop-filter:blur(6px);color:var(--ink);font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line)}
+.cover{position:relative;height:176px;overflow:hidden;background:#0e1626}
+.cover svg{width:100%;height:100%;display:block}
+.cover .badge{position:absolute;top:12px;left:12px;background:rgba(11,18,32,.72);backdrop-filter:blur(6px);font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);display:flex;align-items:center;gap:6px}
+.cover .code{background:var(--accent);color:#1a1205;font-weight:800;font-size:10px;padding:2px 5px;border-radius:5px;letter-spacing:.4px}
 .cover .disc{position:absolute;top:12px;right:12px;background:var(--ok);color:#04210b;font-weight:800;font-size:12px;padding:5px 10px;border-radius:999px}
 .cbody{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .cbody h3{font-size:18px;line-height:1.25}
@@ -70,25 +66,23 @@ section{padding:34px 0}
 .price{display:flex;align-items:baseline;gap:10px;margin-top:4px}
 .price b{font-size:24px;color:var(--accent)}
 .price s{color:var(--mut);font-size:14px}
+.seats{font-size:12px;color:#ff8e6e}
 .cbody .btn{margin-top:auto;width:100%}
-.card.hidden{display:none}
-
-/* features strip */
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .feat b{display:block;margin-bottom:4px}
 .feat span{color:var(--mut);font-size:14px}
-
-/* cta band */
 .band{background:linear-gradient(135deg,rgba(255,176,32,.16),rgba(255,122,69,.1));border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.band h3{font-size:22px;letter-spacing:-.2px}
+.band h3{font-size:22px}
 .band p{color:var(--mut);font-size:14px;margin-top:4px}
-
-/* modal */
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px;color:#c9d3e2}
+.trust b{display:block;color:var(--ink);margin-bottom:4px;font-size:15px}
 .overlay{position:fixed;inset:0;background:rgba(4,8,16,.72);backdrop-filter:blur(4px);z-index:80;display:none;align-items:center;justify-content:center;padding:18px}
 .overlay.on{display:flex}
 .modal{background:var(--card2);border:1px solid var(--line);border-radius:22px;max-width:620px;width:100%;max-height:90vh;overflow:auto;position:relative}
-.mcover{height:150px;display:flex;align-items:center;justify-content:center;font-size:56px;background:linear-gradient(135deg,var(--c),#0b1220 130%);border-radius:22px 22px 0 0}
+.mcover{height:160px;position:relative;overflow:hidden;border-radius:22px 22px 0 0;background:#0e1626}
+.mcover svg{width:100%;height:100%;display:block}
 .mclose{position:absolute;top:12px;right:12px;background:rgba(11,18,32,.7);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:20px;line-height:1;border:1px solid var(--line)}
 .mbody{padding:20px 22px 24px}
 .mbody h3{font-size:23px;margin-bottom:6px}
@@ -96,7 +90,7 @@ section{padding:34px 0}
 .mbody p{color:#c9d3e2;font-size:15px;margin-bottom:14px}
 .mlist{margin:0 0 14px 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px;font-size:14px}
 .mlist li{padding-left:22px;position:relative;color:#d5deea}
-.mlist li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.mlist li::before{content:"\2713";position:absolute;left:0;color:var(--ok);font-weight:700}
 .mlabel{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);margin:14px 0 6px}
 .field{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
 .field label{font-size:13px;color:var(--mut)}
@@ -106,6 +100,8 @@ section{padding:34px 0}
 .ok-box{display:none;background:rgba(55,178,77,.12);border:1px solid rgba(55,178,77,.4);border-radius:14px;padding:14px;margin-top:12px;font-size:14px}
 .ok-box.on{display:block}
 .ok-box a{color:var(--accent);font-weight:700}
+.cta-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px;background:rgba(11,18,32,.94);border-top:1px solid var(--line);gap:10px}
+.cta-bar a{flex:1}
 footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:20px}
 .frow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .contact-line{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px}
@@ -113,17 +109,17 @@ footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid 
   .nav{display:none}
   .hero{padding:46px 0 30px}
   .stats{gap:18px}
+  .cta-bar{display:flex}
 }
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap hrow">
-    <div class="logo">🐴 Мария <span>Тур</span></div>
+    <div class="logo">&#128052; Мария <span>Тур</span></div>
     <nav class="nav">
       <a href="#tours">Горячие туры</a>
-      <a href="#why">Почему мы</a>
+      <a href="#why">Как это работает</a>
       <a href="#contact">Контакты</a>
     </nav>
     <a class="btn sm" id="hdr-tg" href="#" target="_blank" rel="noopener">Написать в Telegram</a>
@@ -141,7 +137,7 @@ footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid 
     <div class="stats">
       <div class="stat"><b id="stat-count">6</b><span>горячих предложений</span></div>
       <div class="stat"><b>−35%</b><span>максимальная скидка</span></div>
-      <div class="stat"><b>1–2</b><span>раза в день новые туры</span></div>
+      <div class="stat"><b>15 мин</b><span>среднее время ответа</span></div>
     </div>
   </div>
 </div>
@@ -156,6 +152,11 @@ footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid 
     </div>
     <div class="filters" id="filters"></div>
     <div class="grid" id="grid"></div>
+    <div class="trust">
+      <div><b>Цены как у туроператора</b>Бронируем напрямую, без наценки агентства.</div>
+      <div><b>Подбор под вас</b>Отель, вылет и даты — под бюджет и настроение.</div>
+      <div><b>Ответ за 15 минут</b>Отвечаем в Telegram с 9:00 до 21:00.</div>
+    </div>
   </div>
 </section>
 
@@ -190,6 +191,11 @@ footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid 
   </div>
 </section>
 
+<div class="cta-bar">
+  <a class="btn" id="bar-tg" href="#" target="_blank" rel="noopener">Написать в Telegram</a>
+  <a class="btn ghost" href="tel:+79312675300">Позвонить</a>
+</div>
+
 <footer>
   <div class="wrap frow">
     <div>© <span id="year"></span> Мария Тур. Все права защищены.</div>
@@ -197,104 +203,219 @@ footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid 
   </div>
 </footer>
 
-<!-- Модальное окно тура -->
 <div class="overlay" id="overlay">
   <div class="modal" id="modal"></div>
 </div>
-
-<script src="config.js"></script>
-<script src="tours.js"></script>
 <script>
+/* ===== НАСТРОЙКИ — правьте здесь ===== */
+const CONFIG = {
+  brand: "Мария Тур",
+  telegram: "https://t.me/mkolotigina",
+  phone: "+7 931 267-53-00",
+  currency: "₽",
+  // Необязательно: URL вебхука (Formspree, Make, свой backend), куда уйдут заявки JSON-ом
+  webhook: ""
+};
+
+/* ===== ГОРЯЧИЕ ТУРЫ — список карточек ===== */
+const TOURS = [
+  {
+    id: "turkey-antalya", country: "Турция", code: "TR", city: "Анталья",
+    title: "Всё включено у моря — 7 ночей",
+    price: 54900, oldPrice: 79900, dates: "27 дек – 3 янв", nights: 7, from: "Москвы",
+    type: "пляж", seats: 3, color: "#e8590c",
+    route: "Анталья → Кемер → каньон Кёпрюлю → водопад Дюден",
+    highlights: ["5★ отель, всё включено", "Прямой перелёт", "Тёплое море +18°C"],
+    events: ["Новогодняя ночь в отеле", "Рынок Кемера по вторникам"],
+    desc: "Классическая Анталья, когда у нас зима: тепло, море, свежие гранаты и горы. Отель с подогреваемым бассейном, на новогоднюю ночь — гала-ужин."
+  },
+  {
+    id: "egypt-hurghada", country: "Египет", code: "EG", city: "Хургада",
+    title: "Красное море и кораллы — 6 ночей",
+    price: 61500, oldPrice: 84000, dates: "28 дек – 3 янв", nights: 6, from: "Москвы",
+    type: "пляж", seats: 4, color: "#1971c2",
+    route: "Хургада → остров Гифтун → заповедник Рас-Мохаммед",
+    highlights: ["Снорклинг с маской", "Отель 4★ у пляжа", "Виза по прилёту"],
+    events: ["Дайв-сафари на целый день", "Вечер с бедуинами в пустыне"],
+    desc: "Вода +24°C в декабре: можно купаться целыми днями. Коралловые рифы прямо у берега, а вечером — звёзды над пустыней."
+  },
+  {
+    id: "uae-dubai", country: "ОАЭ", code: "AE", city: "Дубай",
+    title: "Новогодний Дубай — 5 ночей",
+    price: 98400, oldPrice: 132000, dates: "29 дек – 3 янв", nights: 5, from: "Москвы",
+    type: "город", seats: 2, color: "#f08c00",
+    route: "Дубай → Бурдж-Халифа → пустыня → Абу-Даби",
+    highlights: ["Фейерверк у Бурдж-Халифы", "Сафари в пустыне", "Пляж Jumeirah"],
+    events: ["Новогодний салют", "Фестиваль света в Downtown"],
+    desc: "Встретить год на высоте 828 метров — буквально. Днём — пустыня и верблюды, ночью — город в огнях."
+  },
+  {
+    id: "thailand-phuket", country: "Таиланд", code: "TH", city: "Пхукет",
+    title: "Зимняя Азия — 9 ночей",
+    price: 87300, oldPrice: 115000, dates: "12–21 янв", nights: 9, from: "Москвы",
+    type: "пляж", seats: 5, color: "#0c8599",
+    route: "Пхукет → бухта Пханг-Нга → острова Пхи-Пхи → Пхукет",
+    highlights: ["Плавучие деревни", "Острова Пхи-Пхи", "Уличная еда за копейки"],
+    events: ["Лой Кратонг — фонарики на воде", "Ночной рынок"],
+    desc: "Январь — идеальный сезон для Пхукета: сухо, +30°C, бирюзовая вода. Пхи-Пхи и скалы Джеймса Бонда за один день."
+  },
+  {
+    id: "sochi-krasnaya", country: "Россия", code: "RU", city: "Красная Поляна",
+    title: "Снежные горы и термы — 4 ночи",
+    price: 32500, oldPrice: 41000, dates: "3–7 янв", nights: 4, from: "Москвы",
+    type: "горы", seats: 6, color: "#5f3dc4",
+    route: "Красная Поляна → Роза Хутор → Газпром → набережная",
+    highlights: ["Ски-пасс включён", "Завтраки", "Термальный комплекс"],
+    events: ["Новогодний концерт на Роза Хутор", "Фейерверк над горами"],
+    desc: "Снег, горы и ёлка в самолёте не нужна. Днём — лыжи или сноуборд, вечером — горячий чай и виды на вершины."
+  },
+  {
+    id: "georgia-tbilisi", country: "Грузия", code: "GE", city: "Тбилиси",
+    title: "Вино, серные бани и горы — 5 ночей",
+    price: 44800, oldPrice: 58000, dates: "15–20 янв", nights: 5, from: "Москвы",
+    type: "экскурсии", seats: 4, color: "#2b8a3e",
+    route: "Тбилиси → Мцхета → Казбек → Сигнахи",
+    highlights: ["Дегустации вина", "Горы Кавказа", "Тёплый январь"],
+    events: ["Праздник урожая — алавердоба", "Рынок на Ереванской площади"],
+    desc: "Грузия зимой — это вино, хинкали и Кавказские горы. Пять дней, три региона, одна большая любовь с первого тоста."
+  }
+];
+
 (function(){
-  const cfg = window.MT_CONFIG || {};
-  const tours = window.MT_TOURS || [];
-  const $ = (s) => document.querySelector(s);
-  const money = (n) => n.toLocaleString('ru-RU') + ' ' + (cfg.currency || '₽');
-  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const money = n => Number(n).toLocaleString('ru-RU') + ' ' + (CONFIG.currency || '₽');
 
-  $('#stat-count').textContent = tours.length;
+  document.title = 'Горячие туры — ' + CONFIG.brand;
+  $('#stat-count').textContent = TOURS.length;
   $('#year').textContent = new Date().getFullYear();
-  if (document.title.indexOf(cfg.brand) === -1) document.title = 'Горячие туры — ' + (cfg.brand || '');
-  if (cfg.telegram) $('#hdr-tg').href = cfg.telegram;
+  $('#hdr-tg').href = CONFIG.telegram;
+  $('#bar-tg').href = CONFIG.telegram;
+  $('#contacts').innerHTML =
+    `<a class="btn sm" href="${esc(CONFIG.telegram)}" target="_blank" rel="noopener">Telegram</a>` +
+    `<a class="btn ghost sm" href="tel:${esc(CONFIG.phone.replace(/[^+0-9]/g,''))}">${esc(CONFIG.phone)}</a>`;
 
-  // contacts
-  const contacts = $('#contacts');
-  contacts.innerHTML =
-    (cfg.telegram ? `<a class="btn sm" href="${esc(cfg.telegram)}" target="_blank" rel="noopener">Telegram</a>` : '') +
-    (cfg.phone ? `<a class="btn ghost sm" href="tel:${esc(cfg.phone.replace(/[^+0-9]/g,''))}">${esc(cfg.phone)}</a>` : '');
+  /* ---- рисованные обложки ---- */
+  function scene(t){
+    const id = 'g' + String(t.id).replace(/[^a-z0-9]/g,'');
+    const c = t.color || '#33475b';
+    const sun = '<circle cx="312" cy="62" r="30" fill="#ffe08a" opacity=".92"/>';
+    let art = '';
+    if (t.type === 'пляж'){
+      art = sun +
+        '<rect y="118" width="400" height="82" fill="#0a2e4a"/>' +
+        '<path d="M0 128 Q40 120 80 128 T160 128 T240 128 T320 128 T400 128 V142 H0Z" fill="#0e476f" opacity=".9"/>' +
+        '<path d="M0 150 Q50 142 100 150 T200 150 T300 150 T400 150 V164 H0Z" fill="#0b3a5c" opacity=".8"/>' +
+        '<path d="M58 176 C64 140 68 110 76 86" stroke="#0a1220" stroke-width="7" fill="none" stroke-linecap="round"/>' +
+        '<path d="M76 86 C60 70 40 68 24 78 M76 86 C64 64 46 54 28 54 M76 86 C84 64 100 50 120 48 M76 86 C92 70 112 64 132 72 M76 86 C70 96 52 104 36 108" stroke="#0a1220" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+        '<path d="M250 118 l18-16 18 16z M286 118 l14-12 14 12z" fill="#081524" opacity=".85"/>';
+    } else if (t.type === 'город'){
+      art = sun +
+        '<g fill="#0a1220">' +
+        '<rect x="10" y="120" width="34" height="80"/><rect x="50" y="96" width="30" height="104"/>' +
+        '<rect x="86" y="132" width="40" height="68"/><rect x="132" y="84" width="34" height="116"/>' +
+        '<rect x="172" y="112" width="42" height="88"/><rect x="220" y="70" width="30" height="130"/>' +
+        '<rect x="256" y="126" width="40" height="74"/><rect x="302" y="92" width="36" height="108"/>' +
+        '<rect x="344" y="134" width="46" height="66"/><path d="M232 70 L235 20 L238 70 Z"/></g>' +
+        '<g fill="#ffd166" opacity=".8">' +
+        '<rect x="55" y="106" width="5" height="7"/><rect x="65" y="106" width="5" height="7"/><rect x="55" y="120" width="5" height="7"/><rect x="65" y="134" width="5" height="7"/>' +
+        '<rect x="138" y="94" width="5" height="7"/><rect x="150" y="94" width="5" height="7"/><rect x="138" y="112" width="5" height="7"/><rect x="150" y="130" width="5" height="7"/>' +
+        '<rect x="225" y="84" width="5" height="7"/><rect x="238" y="84" width="5" height="7"/><rect x="225" y="104" width="5" height="7"/><rect x="238" y="120" width="5" height="7"/>' +
+        '<rect x="307" y="104" width="5" height="7"/><rect x="320" y="104" width="5" height="7"/><rect x="307" y="122" width="5" height="7"/><rect x="320" y="138" width="5" height="7"/>' +
+        '<rect x="180" y="124" width="5" height="7"/><rect x="194" y="124" width="5" height="7"/><rect x="180" y="140" width="5" height="7"/></g>';
+    } else if (t.type === 'горы'){
+      art = sun +
+        '<path d="M0 200 L70 96 L130 160 L190 78 L260 170 L320 110 L400 200 Z" fill="#0c1526"/>' +
+        '<path d="M70 96 L52 124 L64 122 L74 132 L88 120 L70 96 Z M190 78 L166 112 L182 108 L192 122 L210 106 L190 78 Z" fill="#eef4ff" opacity=".9"/>' +
+        '<path d="M0 200 L120 140 L220 200 Z M230 200 L310 132 L400 200 Z" fill="#111d33"/>' +
+        '<g fill="#0a1220"><path d="M96 200 l8-22 8 22z M112 200 l7-18 7 18z M300 200 l9-24 9 24z M322 200 l6-16 6 16z"/></g>';
+    } else {
+      art = sun +
+        '<ellipse cx="110" cy="206" rx="220" ry="86" fill="#0d1a2e"/>' +
+        '<ellipse cx="330" cy="214" rx="200" ry="80" fill="#0b1526"/>' +
+        '<g fill="#08111f"><rect x="252" y="132" width="44" height="34"/><path d="M248 132 L274 112 L300 132 Z"/>' +
+        '<rect x="270" y="96" width="8" height="18"/><path d="M262 96 L274 82 L286 96 Z"/>' +
+        '<rect x="262" y="146" width="9" height="12" fill="#ffd166" opacity=".8"/></g>' +
+        '<path d="M30 150 Q90 132 150 152 M180 162 Q240 146 300 164" stroke="#12233c" stroke-width="3" fill="none" opacity=".7"/>';
+    }
+    return '<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="' + esc(t.country) + '">' +
+      '<defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + esc(c) + '"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>' +
+      '<rect width="400" height="200" fill="url(#' + id + ')"/>' + art + '</svg>';
+  }
 
-  // filters
-  const types = ['Все', ...new Set(tours.map(t => t.type))];
+  /* ---- фильтры ---- */
+  const types = ['Все', ...new Set(TOURS.map(t => t.type))];
   let active = 'Все';
   const filtersEl = $('#filters');
   function renderFilters(){
     filtersEl.innerHTML = types.map(t =>
-      `<button class="chip ${t===active?'on':''}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+      '<button class="chip' + (t === active ? ' on' : '') + '" data-t="' + esc(t) + '">' + esc(t) + '</button>').join('');
     filtersEl.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
       active = b.dataset.t; renderFilters(); renderGrid();
     }));
   }
 
+  /* ---- карточки ---- */
   const grid = $('#grid');
+  function discOf(t){ return t.oldPrice ? Math.round((1 - t.price / t.oldPrice) * 100) : 0; }
   function renderGrid(){
-    const list = tours.filter(t => active === 'Все' || t.type === active);
+    const list = TOURS.filter(t => active === 'Все' || t.type === active);
     if (!list.length){ grid.innerHTML = '<p style="color:var(--mut)">Нет предложений в этой категории.</p>'; return; }
     grid.innerHTML = list.map(t => {
-      const disc = t.oldPrice ? Math.round((1 - t.price / t.oldPrice) * 100) : 0;
-      return `<article class="card" style="--c:${esc(t.color||'#334')}">
-        <div class="cover" style="--c:${esc(t.color||'#334')}">
-          <span class="badge">${esc(t.country)} · ${esc(t.city)}</span>
-          ${disc ? `<span class="disc">−${disc}%</span>` : ''}
-          <span>${esc(t.emoji||'✈️')}</span>
-        </div>
-        <div class="cbody">
-          <h3>${esc(t.title)}</h3>
-          <div class="meta"><span>🗓 ${esc(t.dates)}</span><span>🌙 ${t.nights} ноч.</span><span>✈️ из ${esc(t.from)}</span></div>
-          <div class="price"><b>${money(t.price)}</b>${t.oldPrice ? `<s>${money(t.oldPrice)}</s>` : ''}</div>
-          <button class="btn sm" data-id="${esc(t.id)}">Подробнее и заявка</button>
-        </div>
-      </article>`;
+      const d = discOf(t);
+      return '<article class="card">' +
+        '<div class="cover">' + scene(t) +
+          '<span class="badge"><span class="code">' + esc(t.code) + '</span>' + esc(t.country) + ' · ' + esc(t.city) + '</span>' +
+          (d ? '<span class="disc">−' + d + '%</span>' : '') +
+        '</div>' +
+        '<div class="cbody">' +
+          '<h3>' + esc(t.title) + '</h3>' +
+          '<div class="meta"><span>🗓 ' + esc(t.dates) + '</span><span>🌙 ' + t.nights + ' ноч.</span><span>✈️ из ' + esc(t.from) + '</span></div>' +
+          '<div class="price"><b>' + money(t.price) + '</b>' + (t.oldPrice ? '<s>' + money(t.oldPrice) + '</s>' : '') + '</div>' +
+          (t.seats ? '<div class="seats">Осталось ' + t.seats + ' ' + (t.seats === 1 ? 'место' : (t.seats < 5 ? 'места' : 'мест')) + '</div>' : '') +
+          '<button class="btn sm" data-id="' + esc(t.id) + '">Подробнее и заявка</button>' +
+        '</div>' +
+      '</article>';
     }).join('');
     grid.querySelectorAll('button[data-id]').forEach(b =>
       b.addEventListener('click', () => openTour(b.dataset.id)));
   }
 
-  // modal
+  /* ---- модалка тура ---- */
   const overlay = $('#overlay'), modal = $('#modal');
   let current = null;
+
   function openTour(id){
-    current = tours.find(t => t.id === id);
+    current = TOURS.find(t => t.id === id);
     if (!current) return;
-    const t = current;
-    const disc = t.oldPrice ? Math.round((1 - t.price / t.oldPrice) * 100) : 0;
-    modal.innerHTML = `
-      <div class="mcover" style="--c:${esc(t.color||'#334')}">${esc(t.emoji||'✈️')}</div>
-      <button class="mclose" id="mclose" aria-label="Закрыть">×</button>
-      <div class="mbody">
-        <h3>${esc(t.title)}</h3>
-        <div class="meta"><span>${esc(t.country)} · ${esc(t.city)}</span><span>🗓 ${esc(t.dates)}</span><span>🌙 ${t.nights} ноч.</span></div>
-        <div class="price"><b>${money(t.price)}</b>${t.oldPrice ? `<s>${money(t.oldPrice)}</s>` : ''} ${disc ? `<span class="disc" style="position:static;background:var(--ok)">−${disc}%</span>` : ''}</div>
-        <p>${esc(t.desc)}</p>
-        <div class="mlabel">Маршрут</div>
-        <p style="margin:0">${esc(t.route)}</p>
-        <div class="mlabel">Что входит</div>
-        <ul class="mlist">${(t.highlights||[]).map(h=>`<li>${esc(h)}</li>`).join('')}</ul>
-        <div class="mlabel">События и места</div>
-        <ul class="mlist">${(t.events||[]).map(h=>`<li>${esc(h)}</li>`).join('')}</ul>
-        <div class="mlabel">Заявка на этот тур</div>
-        <form id="leadform" novalidate>
-          <div class="field"><label for="lf-name">Ваше имя</label><input id="lf-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required></div>
-          <div class="field"><label for="lf-phone">Телефон или Telegram</label><input id="lf-phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00" required></div>
-          <button class="btn" type="submit" style="width:100%">Отправить заявку</button>
-          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку контактных данных. Ответим в течение 15 минут.</p>
-        </form>
-        <div class="ok-box" id="okbox"></div>
-      </div>`;
+    const t = current, d = discOf(t);
+    modal.innerHTML =
+      '<div class="mcover">' + scene(t) + '</div>' +
+      '<button class="mclose" id="mclose" aria-label="Закрыть">×</button>' +
+      '<div class="mbody">' +
+        '<h3>' + esc(t.title) + '</h3>' +
+        '<div class="meta"><span>' + esc(t.country) + ' · ' + esc(t.city) + '</span><span>🗓 ' + esc(t.dates) + '</span><span>🌙 ' + t.nights + ' ноч.</span></div>' +
+        '<div class="price"><b>' + money(t.price) + '</b>' + (t.oldPrice ? '<s>' + money(t.oldPrice) + '</s>' : '') +
+          (d ? ' <span class="disc" style="position:static;background:var(--ok);padding:3px 9px;border-radius:999px">−' + d + '%</span>' : '') + '</div>' +
+        '<p>' + esc(t.desc) + '</p>' +
+        '<div class="mlabel">Маршрут</div><p style="margin:0">' + esc(t.route) + '</p>' +
+        '<div class="mlabel">Что входит</div><ul class="mlist">' + (t.highlights || []).map(h => '<li>' + esc(h) + '</li>').join('') + '</ul>' +
+        '<div class="mlabel">События и места</div><ul class="mlist">' + (t.events || []).map(h => '<li>' + esc(h) + '</li>').join('') + '</ul>' +
+        '<div class="mlabel">Заявка на этот тур</div>' +
+        '<form id="leadform" novalidate>' +
+          '<div class="field"><label for="lf-name">Ваше имя</label><input id="lf-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required></div>' +
+          '<div class="field"><label for="lf-phone">Телефон или Telegram</label><input id="lf-phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00" required></div>' +
+          '<button class="btn" type="submit" style="width:100%">Отправить заявку</button>' +
+          '<p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку контактных данных. Ответим в течение 15 минут.</p>' +
+        '</form>' +
+        '<div class="ok-box" id="okbox"></div>' +
+      '</div>';
     modal.querySelector('#mclose').addEventListener('click', closeModal);
     modal.querySelector('#leadform').addEventListener('submit', submitLead);
     overlay.classList.add('on');
     document.body.style.overflow = 'hidden';
   }
+
   function closeModal(){
     overlay.classList.remove('on');
     document.body.style.overflow = '';
@@ -312,21 +433,44 @@ footer{padding:34px 0 44px;color:var(--mut);font-size:13px;border-top:1px solid 
       alert('Укажите имя и телефон — так мы сможем связаться.');
       return;
     }
-    const text = `Заявка на тур: ${current.title} (${current.country}, ${current.city}, ${current.dates}, ${money(current.price)}). Имя: ${name}. Контакт: ${phone}`;
-    const saved = JSON.parse(localStorage.getItem('mt_leads') || '[]');
-    saved.push({ tour: current.id, name, phone, at: new Date().toISOString() });
-    localStorage.setItem('mt_leads', JSON.stringify(saved));
+    const text = 'Заявка на тур: ' + current.title + ' (' + current.country + ', ' + current.city + ', ' + current.dates + ', ' + money(current.price) + '). Имя: ' + name + '. Контакт: ' + phone;
+    const lead = { tour: current.id, name: name, phone: phone, at: new Date().toISOString() };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem('mt_leads') || '[]');
+      saved.push(lead);
+      localStorage.setItem('mt_leads', JSON.stringify(saved));
+    } catch (err) {}
+
+    if (CONFIG.webhook){
+      try {
+        fetch(CONFIG.webhook, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(lead)
+        }).catch(() => {});
+      } catch (err) {}
+    }
+
     const box = modal.querySelector('#okbox');
-    const tg = cfg.telegram ? `<a href="${esc(cfg.telegram)}" target="_blank" rel="noopener">Открыть Telegram</a>` : '';
-    box.innerHTML = `Заявка сохранена. Чтобы мы получили её быстрее — <a href="${esc(cfg.telegram)}" target="_blank" rel="noopener">напишите в Telegram</a> и вставьте текст заявки:<br><br>
-      <span style="color:#c9d3e2">${esc(text)}</span><br><br>
-      <button class="btn sm" id="copybtn" type="button">Скопировать текст</button>`;
+    box.innerHTML =
+      '<b>Заявка сформирована.</b><br>Текст заявки уже скопирован — откройте Telegram и вставьте его в чат:<br><br>' +
+      '<span style="color:#c9d3e2">' + esc(text) + '</span><br><br>' +
+      '<a class="btn sm" href="' + esc(CONFIG.telegram) + '" target="_blank" rel="noopener">Открыть Telegram</a> ' +
+      '<button class="btn ghost sm" id="copybtn" type="button">Скопировать ещё раз</button>';
     box.classList.add('on');
-    box.querySelector('#copybtn').addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(text); box.querySelector('#copybtn').textContent = 'Скопировано ✓'; }
-      catch { prompt('Скопируйте текст:', text); }
-    });
     form.style.display = 'none';
+
+    const copy = () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(text);
+      return Promise.reject();
+    };
+    copy().then(() => { const b = box.querySelector('#copybtn'); if (b) b.textContent = 'Скопировано ✓'; })
+         .catch(() => {});
+    box.querySelector('#copybtn').addEventListener('click', () => {
+      copy().then(() => { box.querySelector('#copybtn').textContent = 'Скопировано ✓'; })
+            .catch(() => prompt('Скопируйте текст заявки:', text));
+    });
   }
 
   renderFilters();
