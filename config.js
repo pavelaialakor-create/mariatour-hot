@@ -1,8 +1,7 @@
 // Настройки лендинга — правьте только этот файл
 window.MT_CONFIG = {
   brand: "Мария Тур",
-  tagline: "Горячие туры и ошибки не бывает",
-  telegram: "https://t.me/mariatour",   // ← подставьте свой аккаунт/бот
-  phone: "+7 (900) 000-00-00",          // ← подставьте телефон
+  telegram: "https://t.me/mkolotigina",
+  phone: "+7 931 267-53-00",
   currency: "₽"
 };
